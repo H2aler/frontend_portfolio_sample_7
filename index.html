@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Noto+Sans+KR:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Cursor Effect -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">DEV</span>
+                <span class="logo-cursor">_</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-item">HOME</a></li>
+                <li><a href="#projects" class="nav-item">PROJECTS</a></li>
+                <li><a href="#skills" class="nav-item">SKILLS</a></li>
+                <li><a href="#contact" class="nav-item">CONTACT</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="terminal-window">
+                <div class="terminal-header">
+                    <span class="terminal-title">terminal</span>
+                    <div class="terminal-controls">
+                        <span class="control-dot"></span>
+                        <span class="control-dot"></span>
+                        <span class="control-dot"></span>
+                    </div>
+                </div>
+                <div class="terminal-body">
+                    <div class="terminal-line">
+                        <span class="prompt">$</span>
+                        <span class="command" id="typing-command"></span>
+                        <span class="cursor-blink">_</span>
+                    </div>
+                    <div class="terminal-output" id="terminal-output"></div>
+                </div>
+            </div>
+            <div class="hero-info">
+                <h1 class="hero-title">
+                    <span class="title-char">F</span>
+                    <span class="title-char">R</span>
+                    <span class="title-char">O</span>
+                    <span class="title-char">N</span>
+                    <span class="title-char">T</span>
+                    <span class="title-char">E</span>
+                    <span class="title-char">N</span>
+                    <span class="title-char">D</span>
+                </h1>
+                <h2 class="hero-subtitle">DEVELOPER</h2>
+                <p class="hero-description">웹 인터페이스를 만드는 개발자입니다.</p>
+                <div class="hero-stats">
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="50">0</div>
+                        <div class="stat-label">PROJECTS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="5">0</div>
+                        <div class="stat-label">YEARS</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number" data-target="100">0</div>
+                        <div class="stat-label">COMMITS</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>SCROLL DOWN</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">[</span>
+                PROJECTS
+                <span class="title-bracket">]</span>
+            </h2>
+            <div class="projects-grid">
+                <div class="project-card" data-project="1">
+                    <div class="project-header">
+                        <span class="project-number">01</span>
+                        <span class="project-year">2024</span>
+                    </div>
+                    <h3 class="project-title">E-Commerce Platform</h3>
+                    <p class="project-description">React와 TypeScript를 활용한 전자상거래 플랫폼 개발</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">React</span>
+                        <span class="tech-tag">TypeScript</span>
+                        <span class="tech-tag">Node.js</span>
+                    </div>
+                    <div class="project-link">VIEW →</div>
+                </div>
+                <div class="project-card" data-project="2">
+                    <div class="project-header">
+                        <span class="project-number">02</span>
+                        <span class="project-year">2024</span>
+                    </div>
+                    <h3 class="project-title">Dashboard Application</h3>
+                    <p class="project-description">실시간 데이터 시각화 대시보드</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Vue.js</span>
+                        <span class="tech-tag">D3.js</span>
+                        <span class="tech-tag">Python</span>
+                    </div>
+                    <div class="project-link">VIEW →</div>
+                </div>
+                <div class="project-card" data-project="3">
+                    <div class="project-header">
+                        <span class="project-number">03</span>
+                        <span class="project-year">2023</span>
+                    </div>
+                    <h3 class="project-title">Mobile Web App</h3>
+                    <p class="project-description">모바일 우선 설계 웹 애플리케이션</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Next.js</span>
+                        <span class="tech-tag">Tailwind</span>
+                        <span class="tech-tag">PWA</span>
+                    </div>
+                    <div class="project-link">VIEW →</div>
+                </div>
+                <div class="project-card" data-project="4">
+                    <div class="project-header">
+                        <span class="project-number">04</span>
+                        <span class="project-year">2023</span>
+                    </div>
+                    <h3 class="project-title">Design System</h3>
+                    <p class="project-description">재사용 가능한 컴포넌트 라이브러리</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">Storybook</span>
+                        <span class="tech-tag">Design Tokens</span>
+                        <span class="tech-tag">Accessibility</span>
+                    </div>
+                    <div class="project-link">VIEW →</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">[</span>
+                SKILLS
+                <span class="title-bracket">]</span>
+            </h2>
+            <div class="skills-container">
+                <div class="skills-list">
+                    <div class="skill-item" data-skill="JavaScript">
+                        <div class="skill-header">
+                            <span class="skill-name">JavaScript</span>
+                            <span class="skill-percent" data-percent="90">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-skill="TypeScript">
+                        <div class="skill-header">
+                            <span class="skill-name">TypeScript</span>
+                            <span class="skill-percent" data-percent="85">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-skill="React">
+                        <div class="skill-header">
+                            <span class="skill-name">React</span>
+                            <span class="skill-percent" data-percent="88">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="88"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-skill="Vue.js">
+                        <div class="skill-header">
+                            <span class="skill-name">Vue.js</span>
+                            <span class="skill-percent" data-percent="80">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-skill="CSS">
+                        <div class="skill-header">
+                            <span class="skill-name">CSS/SCSS</span>
+                            <span class="skill-percent" data-percent="92">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="92"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item" data-skill="Node.js">
+                        <div class="skill-header">
+                            <span class="skill-name">Node.js</span>
+                            <span class="skill-percent" data-percent="75">0%</span>
+                        </div>
+                        <div class="skill-bar-container">
+                            <div class="skill-bar" data-width="75"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">
+                <span class="title-bracket">[</span>
+                CONTACT
+                <span class="title-bracket">]</span>
+            </h2>
+            <div class="contact-content">
+                <p class="contact-text">프로젝트나 협업에 관심이 있으시다면 언제든지 연락주세요.</p>
+                <div class="contact-buttons">
+                    <a href="mailto:hello@example.com" class="contact-btn" data-text="EMAIL">
+                        <span>EMAIL</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="https://github.com" class="contact-btn" target="_blank" data-text="GITHUB">
+                        <span>GITHUB</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                    <a href="https://linkedin.com" class="contact-btn" target="_blank" data-text="LINKEDIN">
+                        <span>LINKEDIN</span>
+                        <span class="btn-arrow">→</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; <span id="current-year"></span> | All rights reserved</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
